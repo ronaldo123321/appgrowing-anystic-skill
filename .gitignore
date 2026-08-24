@@ -1,0 +1,26 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*service-account*.json
+
+# Generated reports and logs
+share/
+*.log
+
+# Local/package metadata
+.DS_Store
+.clawhub/
+_meta.json
+
+# Tool caches
+.codex/
+.agents/
+__pycache__/
+.pytest_cache/
+node_modules/
